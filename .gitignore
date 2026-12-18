@@ -1,0 +1,11 @@
+# 가상환경
+.venv/
+venv/
+env/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 저장 도중 잠깐 생기는 임시 파일 (hi.mp3.tmp, myText.mp3.tmp)
+*.tmp
